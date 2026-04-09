@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "redix"
+version = "0.1.0"
+description = "GTFS benchmark scaffold for Redis and MongoDB trip planning"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pymongo>=4.7,<5",
+  "redis>=5.0,<6",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0,<9",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

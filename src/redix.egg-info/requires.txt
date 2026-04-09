@@ -1,0 +1,5 @@
+pymongo<5,>=4.7
+redis<6,>=5.0
+
+[dev]
+pytest<9,>=8.0
